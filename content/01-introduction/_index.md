@@ -5,20 +5,24 @@ weight: 1
 chapter: true
 ---
 
+##
+
 ### Welcome to Public Cloud 105: FortiFlex & FortiCloud Organizations
 
 In this workshop, we'll explore the FortiFlex feature set.  We will show examples and limitations of the Organizations capabilities.  Finally, we'll explore FortiFlex entitlements within an Org structure and provide examples of the FortiFlex API.
 {{< figure src="flex-intro.png" alt="FortiFlex Intro" class="center" >}}
 
 ### Learning Objectives
+
 - Lean how FortiFlex can simplify Fortinet Product Licensing across much of the product portfolio
 - Discover FortiCloud Organizations basic terminology and concepts
 - Understand how FortiFlex operates in a single & multi-tenant environment
 - Learn how to use the FortiFlex API to manage configurations and entitlements
 
 ### Primary Use Cases
+
 - Enterprises
-   - prepaid/flexible licensing
+  - prepaid/flexible licensing
 - MSSP
   - FortiFlex PAY-as-you-Go licensing for customers and/or offered in MSSP Marketplaces
   - Partner/Enterprise/Customer Consolidation & Organization of (FortiCloud Accounts, Users, and Assets)
@@ -34,19 +38,19 @@ By the end of this workshop, you will be able to:
    - Identify key FortiFlex components and their relationships
    - Navigate the FortiFlex WebUI effectively
 
-2. **Manual FortiFlex Operations**
+1. **Manual FortiFlex Operations**
    - Create and manage FortiFlex configurations
    - Entitle devices through the WebUI
    - Modify entitlements to match changing requirements
    - Monitor usage and costs
 
-3. **API-Driven Automation**
+1. **API-Driven Automation**
    - Use the FortiFlex API with Postman
    - Create configurations and entitlements programmatically  
    - Implement serverless automation triggers
    - Integrate FortiFlex with existing workflows
 
-4. **FinOps Best Practices**
+1. **FinOps Best Practices**
    - Optimize costs through usage-based scaling
    - Implement automated provisioning workflows
    - Monitor and report on license utilization
@@ -54,11 +58,12 @@ By the end of this workshop, you will be able to:
 ## Workshop Components
 
 ### Prerequisites
+
 - **Technical Background**: Basics of web apps
 - **Fortinet Knowledge**: Basic familiarity with FortiGate
 
-
 ### Workshop Duration
+
 - **Total Time**: 4 hours
 - **Introduction & Setup**: 60 minutes
 - **Manual Operations**: 45 minutes  
@@ -67,12 +72,15 @@ By the end of this workshop, you will be able to:
 - **Wrap-up & Q&A**: 15 minutes
 
 ### Lab Environment
+
 Your lab environment includes:
+
 - Pre-configured Azure environment & Resource Group
 - FortiCloud account with Flex licensing & Required IAM permissions for FortiFlex operations
 - Sample configurations and scripts
 
 ### Workshop Materials
+
 - Step-by-step lab guides with screenshots
 - FortiFlex API Postman collection
 - Best practices documentation
@@ -80,6 +88,7 @@ Your lab environment includes:
 ## Success Criteria
 
 You'll know you've mastered the material when you can:
+
 - Provision a FortiGate in under 15 minutes using FortiFlex
 - Automate entitlement changes through API calls
 - Explain the cost benefits of usage-based licensing to customers
@@ -88,4 +97,3 @@ You'll know you've mastered the material when you can:
 ---
 
 **Ready to get started?** Let's explore the FortiFlex platform components.
-

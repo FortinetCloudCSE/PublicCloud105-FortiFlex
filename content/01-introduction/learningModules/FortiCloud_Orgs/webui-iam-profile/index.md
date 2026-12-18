@@ -11,5 +11,4 @@ weight: 30
 | 3      | Add Fortinet Product Portals         |
 | 4      | Specify Permissions per portal       |
 
-
 {{< figure src="webui-iam-profile.png" >}}

@@ -9,10 +9,8 @@ chapter: false
 |                    |                                                                                   |  
 |:------------------:|:----------------------------------------------------------------------------------|
 |      **Goal**      | Gain Experience with the FortiFlex API                                            |
-|      **Task**      | Import FortiCloud Postman Collection, Authenticate, and explore the FortiFlex API | 
-| **Validation**     | Stop and Start FortiFlex Entitlement via Postman                                          |
-
-
+|      **Task**      | Import FortiCloud Postman Collection, Authenticate, and explore the FortiFlex API |
+| **Validation**     | Stop and Start FortiFlex Entitlement via Postman                                  |
 
 In this section, you'll learn about the building blocks of automating FortiFlex operations...the FortiFlex REST API
 
@@ -20,48 +18,50 @@ We'll start by setting up Postman with our FortiFlex Collection, then create an 
 
 Make sure you have Postman setup, and if not check Step 3 of the [Setup Guide!]({{% ref "/02-quickstart/setup-guide/" %}})
 
-### Step 1: Import FortiFlex Postman Collection 
+## Step 1: Import FortiFlex Postman Collection
+
 The following steps should remain relatively consistent regardless of how you're using Postman, so open Postman and proceed.
 
 {{< tabs >}}
 
 {{% tab title="Import FortiFlex Postman Collection" %}}
-  - In Postman, use an existing collection, or create a new one if you'd like
-  - click on **File**-->**Import** in the top left corner, or **Import** button in the top left of the collection
-  - On the import dialog, paste the following URL: 
-    - `https://github.com/FortinetCloudCSE/fortiflexvm-api/blob/main/api/Postman/v2/FortiCloud%20Collection%20AssetMgmt%2C%20Organization%2C%20IAM%2C%20FortiFlex.postman_collection.json`
-  - You should see the **FortiCloud Collection** appear in the left sidebar
-  {{< figure src="p-import.png" alt="Postman Import Collection" >}}
+
+- In Postman, use an existing collection, or create a new one if you'd like
+- click on **File**-->**Import** in the top left corner, or **Import** button in the top left of the collection
+- On the import dialog, paste the following URL: 
+  - `https://github.com/FortinetCloudCSE/fortiflexvm-api/blob/main/api/Postman/v2/FortiCloud%20Collection%20AssetMgmt%2C%20Organization%2C%20IAM%2C%20FortiFlex.postman_collection.json`
+- You should see the **FortiCloud Collection** appear in the left sidebar
+{{< figure src="p-import.png" alt="Postman Import Collection" >}}
 {{% /tab %}}
 
 {{% tab title="Postman Collection Variables" %}}
-  - All variables used in the collection are stored at the highest level of the Collection (rather than in a seperate environment file)
-  - Click on **Collection Title** in the left sidebar, then click on the **Variables** tab
-  - You'll see variables for the following
 
-|                    |                                                                                   |                             |
-|------------------|----------------------------------------------------------------------------------|---------------------------|
-| **API Base URLs**  | BASE URLs for each of the specific Service Endpoints                               | pre-set                     |
-| **api_username**   | Used for Authentication                                                            | user-set                    |
-| **api_password**   | Used for Authentication                                                            | user-set                    |
-| **accountId**      | Specify the FortiCloud Account we're targetting                                    | user-set                    |
-| **programSerialNumber** | Specifies the FortiFlex Program Serial Number                                 | auto-set (overridable)      |
-| **client_id**      | for authentication (only used to override the automated client_id in the script)   | auto-set (overridable)      |
-| **access_token**   | stores Bearer token returned from authentication request for each client_id/request | auto-set                    |
-| **expires_at**     | stores token expiration checked on each use to see if refresh needed               | auto-set                    |
+- All variables used in the collection are stored at the highest level of the Collection (rather than in a seperate environment file)
+- Click on **Collection Title** in the left sidebar, then click on the **Variables** tab
+- You'll see variables for the following
 
-
+|                         |                                                                                     |                             |
+|-------------------------|-------------------------------------------------------------------------------------|-----------------------------|
+| **API Base URLs**       | BASE URLs for each of the specific Service Endpoints                                | pre-set                     |
+| **api_username**        | Used for Authentication                                                             | user-set                    |
+| **api_password**        | Used for Authentication                                                             | user-set                    |
+| **accountId**           | Specify the FortiCloud Account we're targeting                                      | user-set                    |
+| **programSerialNumber** | Specifies the FortiFlex Program Serial Number                                       | auto-set (overridable)      |
+| **client_id**           | for authentication (only used to override the automated client_id in the script)    | auto-set (overridable)      |
+| **access_token**        | stores Bearer token returned from authentication request for each client_id/request | auto-set                    |
+| **expires_at**          | stores token expiration checked on each use to see if refresh needed                | auto-set                    |
 
 {{< figure src="p-collect-vars.png" alt="Postman Collection Variables" >}}
 {{% notice tip %}}
-In most situations, the only variables you'll need to modify are the **api_user**, **api_password**, and **accountId**.  You will notice the **access_tokens** populate as you launch different API requests 
+In most situations, the only variables you'll need to modify are the **api_user**, **api_password**, and **accountId**.  You will notice the **access_tokens** populate as you launch different API requests
 {{% /notice %}}
 
 {{% /tab %}}
 {{% tab title="Explore Collection Script" %}}
+
   - We've set up the FortiCloud Postman collection to automate the authentication process and store the access token for use in subsequent requests
     - You can see the scripting used to fetch Bearer tokens by clicking on the **Scripts** tab at the top level of the Collection, and viewing the **Pre-request Script**
-    - Pseudocode 
+    - Pseudocode
       ```
       1. Grab the URL of the request, along with the API Username and Password
       2. Set the authentication client_id depending on the path in the URL
@@ -72,8 +72,7 @@ In most situations, the only variables you'll need to modify are the **api_user*
 {{% /tab %}}
 {{< /tabs >}}
 
-
-### Step 2: API Authentication Setup
+## Step 2: API Authentication Setup
 
 {{< tabs >}}
 {{% tab title="FortiCloud IAM Portal" %}}
@@ -86,6 +85,7 @@ Click on **Users (left nav menu) --> Add New --> API User**
 {{<figure src="create-api-user.png" alt="Create FortiFlex API User"  >}}
 {{% /tab %}}
 {{% tab title="API User" %}}
+
 - Enter a description for the API User such as: `flex[XX]` where [XX] is your flex student number
 - Choose the **SysAdmin** Permission Profile
 - Click Next
@@ -107,6 +107,7 @@ Keep these API credentials handy as we'll use them for the rest of the workshop!
 {{% /tab %}}
 
 {{% tab title="Postman Variables" %}}
+
 - Back in Postman, enter the newly created **apiId** and **password** into the Postman Collection Variables
 - Copy the `apiId` from the credentials text file into the **api_user** field
 - Copy the `password` from the credentials text file into the **api_password** field
@@ -138,12 +139,14 @@ If you get an error at this step, please double-check everything and-or check wi
 {{% /tab %}}
 {{< /tabs >}}
 
-### Step 3: Basic List Actions
+## Step 3: Basic List Actions
+
 Let's take a moment to understand FortiFlex API list actions
 {{< tabs >}}
 
 {{% tab title="Configuration List" %}}
 To view configurations
+
 - In the Collection's **Configurations** folder, open the **Post/List** request
   - Notice how the request URL is built with the **Base URL Variable**
   - Notice the **Request Body** requires a **programSerialNumber**, which is a variable already populated from our last request to list programs!
@@ -155,22 +158,25 @@ To view configurations
 {{% /tab %}}
 {{% tab title="Entitlement List" %}}
 Next, we can retrieve a list of Entitlements by sending a request to the **/entitlements/list** endpoint.
+
 - In the Collection's **Entitlements** folder, open the **Post List** request
 - Enter the **configId** returned from the previous request into the **Body** of the **Get Entitlements** request, and click **Send**
 {{< figure src="p-entitlements-list.png" alt="FortiFlex Entitlements List" >}}
 {{% /tab %}}
 {{< /tabs >}}
-     
-### Step 4: Entitlement Management via API
+
+## Step 4: Entitlement Management via API
+
 Let's look at modifying entitlements via the API
 {{% notice note %}}
-The FortiFlex API is incredibly powerful and can create/modify every type of FortiFlex Config and Entitlement available.  However, doing so in a workshop would be complicated and create a large amount of overhead.  As such, the simplest mechanism to show modification of Flex entites is stopping and starting the entitlement you've already created!
+The FortiFlex API is incredibly powerful and can create/modify every type of FortiFlex Config and Entitlement available.  However, doing so in a workshop would be complicated and create a large amount of overhead.  As such, the simplest mechanism to show modification of Flex entities is stopping and starting the entitlement you've already created!
 
 In a production environment, the main use case for stopping and starting entitlements would be in auto-scaling clusters where standby members aren't active all the time, so we don't need incur FortiFlex point deductions while the instances are not in use
 {{% /notice %}}
 
 {{< tabs >}}
 {{% tab title="Stop Entitlement" %}}
+
 - Open the **Stop** request from the **Entitlements** folder in the collection
 - Under the **Body** tab, enter the **serialNumber** you got from the previous request
 - Click **Send** to disable the entitlement
@@ -190,6 +196,7 @@ In a production environment, the main use case for stopping and starting entitle
 
 {{% notice info %}}
 **API Basics Complete!** You've successfully:
+
 - Authenticated with the FortiFlex API using Postman
 - Viewed configurations and entitlements programmatically
 - Made a simple modification to an existing entitlement
@@ -203,6 +210,3 @@ In a production environment, the main use case for stopping and starting entitle
 - **Best Practices Learned**:
   - Always validate API responses before proceeding to next steps
   - Use Collection variables for sensitive data like API keys, and to automate future steps
-
-
-
