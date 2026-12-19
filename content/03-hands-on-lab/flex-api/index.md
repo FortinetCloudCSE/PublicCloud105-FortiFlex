@@ -28,7 +28,7 @@ The following steps should remain relatively consistent regardless of how you're
 
 - In Postman, use an existing collection, or create a new one if you'd like
 - click on **File**-->**Import** in the top left corner, or **Import** button in the top left of the collection
-- On the import dialog, paste the following URL: 
+- On the import dialog, paste the following URL:
   - `https://github.com/FortinetCloudCSE/fortiflexvm-api/blob/main/api/Postman/v2/FortiCloud%20Collection%20AssetMgmt%2C%20Organization%2C%20IAM%2C%20FortiFlex.postman_collection.json`
 - You should see the **FortiCloud Collection** appear in the left sidebar
 {{< figure src="p-import.png" alt="Postman Import Collection" >}}
@@ -59,16 +59,18 @@ In most situations, the only variables you'll need to modify are the **api_user*
 {{% /tab %}}
 {{% tab title="Explore Collection Script" %}}
 
-  - We've set up the FortiCloud Postman collection to automate the authentication process and store the access token for use in subsequent requests
-    - You can see the scripting used to fetch Bearer tokens by clicking on the **Scripts** tab at the top level of the Collection, and viewing the **Pre-request Script**
-    - Pseudocode
-      ```
-      1. Grab the URL of the request, along with the API Username and Password
-      2. Set the authentication client_id depending on the path in the URL
-      3. If (No bearer token or it's already expired): get a new bearer token with api_username, api_password, and client_id
-      4. Set the bearer token in the request header for the given request type
-      ```
-      {{< figure src="p-collect-script.png" alt="Postman Collection script" >}}
+- We've set up the FortiCloud Postman collection to automate the authentication process and store the access token for use in subsequent requests
+  - You can see the scripting used to fetch Bearer tokens by clicking on the **Scripts** tab at the top level of the Collection, and viewing the **Pre-request Script**
+  - Pseudocode
+
+  ``` bash
+  1. Grab the URL of the request, along with the API Username and Password
+  2. Set the authentication client_id depending on the path in the URL
+  3. If (No bearer token or it's already expired): get a new bearer token with api_username, api_password, and client_id
+  4. Set the bearer token in the request header for the given request type
+  ```
+
+  {{< figure src="p-collect-script.png" alt="Postman Collection script" >}}
 {{% /tab %}}
 {{< /tabs >}}
 

@@ -5,63 +5,70 @@ weight: 31
 chapter: false
 ---
 
-|                            |                                                                                                                                                                   |  
-|:--------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Goal**                   | Gain Experience with the FortiFlex WebUI                                                                                                                          |
-| **Task**                   | Create a FortiFlex configuration and entitlement, deploy a FortiGate VM in Azure using the entitlement, and then update the configuration to increase vCPU count.
-| **Validation** | FortiFlex Licensed 4vCPU FortiGate VM in Azure with matching SN and License.                                                                                      |
+|                |                                                                                                                                                          |
+|:--------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Goal**       | Gain Experience with the FortiFlex WebUI                                                                                                                 |
+| **Task**       | Create a FortiFlex configuration and entitlement, deploy a FortiGate VM in Azure using the entitlement, update the configuration to increase vCPU count. |
+| **Validation** | FortiFlex Licensed 4vCPU FortiGate VM in Azure with matching SN and License.                                                                             |
 
 In this section, you'll learn how to manage FortiFlex entitlements through the FortiCloud web interface, providing a foundational understanding of FortFlex,
 {{% notice note %}}
 If you need help accessing Azure/FortiCloud/FortiFlex Portal, please refer to the [Workshop Setup Guide]({{% ref "/02-quickstart/setup-guide/" %}}) page from QuickStart.
 {{% /notice %}}
 
-
-
-### Step 1: Create a Configuration
+## Step 1: Create a Configuration
 
 Every FortiFlex  subscription starts with a configuration. A configuration defines the product type, form factor, and service package for your FortiFlex subscription. You can create multiple configurations to manage different products or services.
 
-{{< tabs >}} 
+{{< tabs >}}
 
 {{% tab title="Access FortiFlex Dashboard" %}}
 
-**Start from the FortiCloud Dashboard**
-- Click on "Services", then  "FortiFlex" in the navigation menu {{< figure src="flex-menu.png" alt="FCLD Menu" >}}
+### Start from the FortiCloud Dashboard
+
+- Click on "Services", then "FortiFlex" in the navigation menu {{< figure src="flex-menu.png" alt="FCLD Menu" >}}
 {{% /tab %}}
 
 {{% tab title="Create new Configuration" %}}
 
-**Navigate to Configurations**
+### Navigate to Configurations
+
 - In the FortiFlex dashboard, click "Configurations"
-- You should see an empty list or existing lab configurations {{< figure src="flex-configsempty.png" alt="FCLD Menu" >}}
-- Click the **+ New Configuration** button
+- You should see an empty list or existing lab configurations
+{{< figure src="flex-configsempty.png" alt="FCLD Menu" >}}
+- Click the **+New Configuration** button
 {{% /tab %}}
 
 {{% tab title="Config Wizard" %}}
-You'll see the configuration wizard. Enter details as follows: 
+You'll see the configuration wizard. Enter details as follows:
 
-  - Name: **`XPerts25-FGT-VM`** (or any name you prefer)
-  - Select Form Factor: **Virtual Machines**
-  - Product Type: **FortiGate Virtual Machine - Service Bundle**
-  - Click **Next** {{< figure src="config-new.png" alt="Config Wizard" >}}
+- Name: **`PC105-FGT-VM`** (or any name you prefer)
+- Select Form Factor: **Virtual Machines**
+- Product Type: **FortiGate Virtual Machine - Service Bundle**
+- Click **Next**
+{{< figure src="config-new.png" alt="Config Wizard" >}}
 {{% /tab %}}
 
 {{% tab title="Config Details" %}}
 On the next screen, set the following details:
 
-  - Number of CPU's: **2**
-  - Service Package: **UTP**
-  - Leave Virtual domains set to **0**
-  - Click **Next** {{< figure src="config-details.png" alt="Config Details" >}}
+- Number of CPU's: **2**
+- Service Package: **UTP**
+- Leave Virtual domains set to **0**
+- Click **Next**
+{{< figure src="config-details.png" alt="Config Details" >}}
 {{% /tab %}}
 
 {{% tab title="Config Review & Submit" %}}
-Review the details of your configuration and click **Submit** {{< figure src="config-review.png" alt="Config Review" >}}
+Review the details of your configuration and click **Submit**
+{{< figure src="config-review.png" alt="Config Review" >}}
 {{% /tab %}}
 
 {{% tab title="Config Success" %}}
-You'll see the config successfully created  {{< figure src="config-success.png" alt="Config Success" >}}
+You'll see the config successfully created
+{{< figure src="config-success.png" alt="Config Success" >}}
+
+- Click **List** to return to the list of configurations
 {{% /tab %}}
 {{< /tabs >}}
 
@@ -69,7 +76,7 @@ You'll see the config successfully created  {{< figure src="config-success.png" 
 
 Once you have a configuration, you can create entitlements. An entitlement is a license that allows you to use the product defined in your configuration.
 
-{{< tabs >}} 
+{{< tabs >}}
 
 {{% tab title="Create Entitlement"%}}
 Navigate to the Flex Entitlements tab and click **+ New Entitlement** {{< figure src="entitle-new.png" alt="Flex Entitlements" >}}
@@ -78,9 +85,9 @@ Navigate to the Flex Entitlements tab and click **+ New Entitlement** {{< figure
 {{% tab title="Entitlement Wizard" %}}
 Fill in the following details in the entitlement wizard:
 
-  - Product Type: Select **FortiGate Virtual Machine - Service Bundle**
-  - Select the configuration you created above in Step 1 from the dropdown
-  - Click **Next** {{< figure src="entitle-details.png" alt="Entitlement Wizard" >}}
+- Product Type: Select **FortiGate Virtual Machine - Service Bundle**
+- Select the configuration you created above in Step 1 from the dropdown
+- Click **Next** {{< figure src="entitle-details.png" alt="Entitlement Wizard" >}}
 {{% /tab %}}
 
 {{% tab title="Entitlement Review & Submit" %}}
@@ -133,18 +140,18 @@ If you see anything referencing **PAYG (Pay-As-You-Go)**, you are viewing the wr
 Use the **flexXX** username you've been assigned. Replace **[XX]** with your specific number.
 {{% /notice %}}
 
- - Under **Instance details**, select/enter the following:
-     - **Region**: **East US**
-     - **FGT VM instance Architecture**: **ARM64**
-     - **FortiGate administrative username**: `flex[XX]`
-     - **FortiGate password**/**Confirm password**:  `FortinetAzure2025!`
-     - **Fortigate Name Prefix**:  `flex[XX]`
-     - **Resource Group**: `flex[XX]-flex104-workshop`
- - Select **Next**.
+- Under **Instance details**, select/enter the following:
+  - **Region**: **East US**
+  - **FGT VM instance Architecture**: **ARM64**
+  - **FortiGate administrative username**: `flex[XX]`
+  - **FortiGate password**/**Confirm password**:  `FortinetAzure2025!`
+  - **Fortigate Name Prefix**:  `flex[XX]`
+  - **Resource Group**: `flex[XX]-flex104-workshop`
+- Select **Next**.
 
  {{< figure src="createVM-basic.png" alt="VM Creation Basics" >}}
 
-{{% /tab %}} 
+{{% /tab %}}
 
 
 {{% tab title="Assign Entitlement" %}}
@@ -182,9 +189,10 @@ Copy the Public IP address. {{< figure src="azure-vm-Pubip.png" alt="VM Public I
 {{% /tab %}}
 
 {{% tab title="FGT Web UI" %}}
+
 - In a **new browser tab**, enter the **public IP address** of the FortiGate VM in the address bar in the format: `https://a.b.c.d`
-- Accept the security warnings for the unsigned Cert. 
-- You will be prompted to log in. 
+- Accept the security warnings for the unsigned Cert.
+- You will be prompted to log in.
 - Use the username and password you set during the VM creation (e.g., `flex[XX]` and `FortinetAzure2025!`).
 
   {{< figure src="fgt-login.png" alt="FGT Login" >}}
@@ -204,16 +212,17 @@ Copy the Public IP address. {{< figure src="azure-vm-Pubip.png" alt="VM Public I
 </div>
 
 You can also verify the license via CLI in FortiOS.
-```get system status``` 
-You will see the matching SN, with Valid License, and the number of vCPU's allowedreflecting the assigned entitlement. {{< figure src="fgt-SYSTEM-STATUS.png" alt="FGT License Info" >}}
+```get system status```
+You will see the matching SN, with Valid License, and the number of vCPU's allowed reflecting the assigned entitlement. {{< figure src="fgt-SYSTEM-STATUS.png" alt="FGT License Info" >}}
 {{% /tab %}}
 
 {{< /tabs >}}
 
 ### Step 5: Update the Flex Config & Entitlement to add Additional new vCPU count
+
 Next, we'll update the FortiFlex configuration to increase the licensed vCPU count.
 
-{{< tabs >}} 
+{{< tabs >}}
 
 {{% tab title="Edit Configuration"%}}
 In the FortiFlex dashboard, navigate to the Configurations tab. Select the configuration you created earlier and click on the edit icon. {{< figure src="flex-config-edit.png" alt="Edit Config" >}}
@@ -236,18 +245,18 @@ The entitlement linked this configuration will automatically reflect the vCPU ch
 {{< /tabs >}}
 
 ### Step 6: Double the vCPU on the Azure FortiGate VM
+
 Now, we'll change the VM size in Azure to double the vCPU from 2 to 4.
 
-{{< tabs >}} 
+{{< tabs >}}
 
 {{% tab title="Resize the VM" %}}
-Go to the VM Overview Page and then on left side click on **Availability + scale** and then **Size**. For simplicy and speed, we're going to select the same Family and Options VM with **4CPU's** which is: **`D4ps_v6`** and click "Resize". {{< figure src="azure-vm-resize.png" alt="Azure Resize VM" >}}
+Go to the VM Overview Page and then on left side click on **Availability + scale** and then **Size**. For simplicity and speed, we're going to select the same Family and Options VM with **4CPU's** which is: **`D4ps_v6`** and click "Resize". {{< figure src="azure-vm-resize.png" alt="Azure Resize VM" >}}
 
-You'll see a confirmation message that the resize is in progress. This may take a few minutes. 
+You'll see a confirmation message that the resize is in progress. This may take a few minutes.
 
 Proceed when you see the successful message {{< figure src="azure-vm-resize-success.png" alt="Azure Resize Success" >}}
 {{% /tab %}}
-
 
 {{% tab title="Verify CPU Count" %}}
 On the VM Overview Page, you can verify that the VM size has been updated to reflect the new vCPU count. {{< figure src="azure-vm-4vcpu.png" alt="Azure VM Size" >}}
@@ -256,7 +265,6 @@ On the VM Overview Page, you can verify that the VM size has been updated to ref
 {{< /tabs >}}
 
 ### Step 7: Add the additional CPU's to FortiGate
-
 
 Finally, log back into the FortiGate VM WebUI to verify that the license now reflects the updated vCPU count, and add the additional CPU's to the FortiGate configuration.
 
@@ -268,17 +276,18 @@ Copy the Public IP address. {{< figure src="azure-vm-Pubip.png" alt="VM Public I
 {{% /tab %}}
 
 {{% tab title="FGT Web UI" %}}
+
 - In a **new browser tab**, enter the **public IP address** of the FortiGate VM in the address bar
-- Accept the security warnings for the unsigned Cert. 
-- You will be prompted to log in. 
+- Accept the security warnings for the unsigned Cert.
+- You will be prompted to log in.
   - Use the username and password you set during the VM creation (e.g., `flexXX` and `FortinetAzure2025!`).
-  - You can skip the inital setup by choosing **Later**
-  - You'll see the FortiGate Status Dashboard where the License will show 2/4 Allocated vCPU 
+  - You can skip the initial setup by choosing **Later**
+  - You'll see the FortiGate Status Dashboard where the License will show 2/4 Allocated vCPU
   - You can also verify the vCPU via CLI.
   - ```get system status```
   - You will see **2/4 vCPU**. {{< figure src="vm-4cpu-lic.png" alt="FGT License Info 4vCPU" >}}
 {{% /tab %}}
-   
+
 {{% tab title="Add CPU's to FGT" %}}
 To add the additional CPU's to the FortiGate configuration, open the system CLI and run the following commands:
 
@@ -291,7 +300,7 @@ Then verify the CPU count again:
 ```bash
 get system status
 ```
+
 You should now see **4/4 vCPU** allocated. {{< figure src="vm-4-4-cpu.png" alt="FGT License Info 4vCPU Added" >}}
 {{% /tab %}}
 {{< /tabs >}}
-
