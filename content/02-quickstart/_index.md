@@ -5,11 +5,7 @@ weight: 2
 chapter: true
 ---
 
-
-
-
 {{< launchdemoform labdefinition="flex-105" >}}
-
 
 {{% notice warning %}}
 You must submit a valid email address here to get an account provisioned for this workshop.  

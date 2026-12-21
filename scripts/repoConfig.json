@@ -48,7 +48,7 @@
   },
   {
     "text": "FortiCloud Organization & IAM Docs",
-    "URL": "https://docs.fortinet.com/product/forticloud/25.2",
+    "URL": "https://docs.fortinet.com/product/forticloud/26.4",
     "icon": "fa-tools",
     "weight":40
   },
@@ -58,9 +58,9 @@
     "icon": "fa-tools",
     "weight":45
   },
-   {
+  {
     "text": "FortiFlex Docs",
-    "URL": "https://docs.fortinet.com/product/flex-vm/25.2",
+    "URL": "https://docs.fortinet.com/product/flex-vm/26.4",
     "icon": "fa-tools",
     "weight":50
   },

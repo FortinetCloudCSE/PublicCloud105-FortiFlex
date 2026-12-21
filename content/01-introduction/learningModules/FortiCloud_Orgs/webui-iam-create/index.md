@@ -8,9 +8,9 @@ User creation is generally the same as IAM Users, IdP Role creation, or API User
 | Number | Explanation                                                             |
 |--------|-------------------------------------------------------------------------|
 | 1      | User/Role Name                                                          |
-| 2      | User Tyle (Local or Organization)                                       |
-| 3      | Permission Scope (OU bucket or specific Account                         |
-| 4      | Permission Profile (choose from pre-created profiles |
+| 2      | User Type (Local or Organization)                                       |
+| 3      | Permission Scope (OU bucket or specific Account)                        |
+| 4      | Permission Profile (choose from pre-created profiles)                   |
 
 {{< notice warning >}}
 IAM Users and IdP Roles can have ONLY 1 Permission Scope and 1 Permission Profile.  You cannot layer multiples on a single user/role.

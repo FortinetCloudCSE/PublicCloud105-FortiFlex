@@ -9,8 +9,6 @@ weight: 12
 | 2      | Create Sub-OU's                                                    |
 | 3      | Create FortiCloud Accounts in current OU view (no email necessary) |
 | 4      | FortiCloud Account View                                            |
- | 5      | Invite existing FortiCloud Accounts to the Org                     |
-
-
+| 5      | Invite existing FortiCloud Accounts to the Org                     |
 
 {{< figure src="fcld_orgs.png" >}}
