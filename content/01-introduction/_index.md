@@ -22,7 +22,7 @@ In this workshop, we'll explore the FortiFlex feature set.  We will show example
 ### Primary Use Cases
 
 - Enterprises
-  - prepaid/flexible licensing
+  - Prepaid/flexible licensing
 - MSSP
   - FortiFlex PAY-as-you-Go licensing for customers and/or offered in MSSP Marketplaces
   - Partner/Enterprise/Customer Consolidation & Organization of (FortiCloud Accounts, Users, and Assets)

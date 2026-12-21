@@ -114,7 +114,7 @@ We will be using an existing Postman Collection to interact with the FortiFlex A
 
 ### Installing Postman
 
-**Option 1: Desktop Application (Recommended)**
+#### Option 1: Desktop Application (Recommended)
 
 <span style="font-size:2em; animation: pointLeft 1s infinite alternate;">👈</span>
 
@@ -129,7 +129,7 @@ We will be using an existing Postman Collection to interact with the FortiFlex A
 2. Install following the standard process for your operating system
 3. Create a free Postman account when prompted
 
-**Option 2: Web Version**
+#### Option 2: Web Version
 
 1. Go to [https://web.postman.co/](https://web.postman.co/)
 2. Sign in with your Google or create a Postman account

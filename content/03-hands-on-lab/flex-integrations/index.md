@@ -175,7 +175,7 @@ You'll notice the parameters show the config is set for **4 CPUs**, and the **Cr
 {{% /tab %}}
 
 {{% tab title="Modify Config" %}}
-From the FortiFlex Configurations Page, Click on **Modify Configuration** for the **XPerts25-FGT-VM** Flex Config and set it back to 2 CPU's.  
+From the FortiFlex Configurations Page, Click on **Modify Configuration** for the **XPerts25-FGT-VM** Flex Config and set it back to 2 CPUs.  
 
 Confirm the changes and you'll see the **Create Entitlement** Button Activate.
 

@@ -4,7 +4,7 @@ weight: 1
 archetype: "home"
 ---
 
-# FortiFlex Workshop
+## FortiFlex Workshop
 
 ## Real-World Scenario: CloudSecure Solutions MSSP Challenge
 

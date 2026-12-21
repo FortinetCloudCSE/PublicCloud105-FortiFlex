@@ -152,7 +152,7 @@ To view configurations
 - In the Collection's **Configurations** folder, open the **Post/List** request
   - Notice how the request URL is built with the **Base URL Variable**
   - Notice the **Request Body** requires a **programSerialNumber**, which is a variable already populated from our last request to list programs!
-    - If yours isn't populated for some reason, For this Workshop, we're focusing on FortiFlex MSSP(postpaid), and the Program SN is: `ELAVMS0000000518`
+    - If yours isn't populated for some reason, For this Workshop, we're focusing on FortiFlex MSSP(postpaid), and the Program Serial Number is: `ELAVMS0000000518`
   - Click **Send**
   - You should see a response with a 200 OK status and a list of configurations and their **id** in the response body
   {{< figure src="p-config-list.png" alt="FortiFlex Configurations List Body"  >}}

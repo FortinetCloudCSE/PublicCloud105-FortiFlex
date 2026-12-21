@@ -10,14 +10,14 @@ chapter: false
 
 FortiFlex is Fortinet's usage-based licensing solution that transforms how organizations consume and manage Fortinet security services. Instead of traditional fixed licenses, FortiFlex provides:
 
-- **Pay-as-you-use billing** based on actual consumption
+- **Pay-as-you-Go billing** based on actual consumption
 - **API-driven automation** for instant provisioning
 - **Flexible scaling** to match business demands
 - **Simplified management** through centralized control
 
 ## Supported Products?
 
-[VM's, Hardware Services, Cloud/SaaS](https://docs.fortinet.com/document/flex-vm/25.3.0/administration-guide/883447/service-offerings)
+[VM's, Hardware Services, Cloud/SaaS](https://docs.fortinet.com/document/flex-vm/26.4.1/administration-guide/883447/service-offerings)
 
 {{< figure src="flex-consumption.png" alt="FortiFlex Products" class="center" >}}
 
@@ -25,10 +25,10 @@ FortiFlex is Fortinet's usage-based licensing solution that transforms how organ
 
 {{< figure src="Flex-2Programs.png" alt="FortiFlex Models" class="center" >}}
 
-- FortiFlex Enterprise(also called FortiFlex prepaid subscription service): Designed for individual organizations to manage their own Fortinet deployments with flexible licensing.
-  - Flex Points are purchased in advance and consumed as Fortinet products are deployed.
+- FortiFlex Enterprise (also called FortiFlex prepaid subscription service): Designed for individual organizations to manage their own Fortinet deployments with flexible licensing.
+  - FortiFlex Points are purchased in advance and consumed as Fortinet products are deployed.
   - Ideal for enterprises with predictable usage patterns and a need for direct control over their security infrastructure.
-- FortiFlex MSSP(also referred to a FortiFlex postpaid subscription service): Tailored for Managed Security Service Providers (MSSPs) to offer Fortinet services to multiple customers.
+- FortiFlex MSSP (also referred to a FortiFlex postpaid subscription service): Tailored for Managed Security Service Providers (MSSPs) to offer Fortinet services to multiple customers.
   - Allows MSSPs to manage multiple customer deployments from a single FortiFlex account.
   - Provides features for multi-tenancy, centralized billing, and customer management.
   - Ideal for MSSPs looking to provide automated Marketplace deployments with flexible billing to their customers.
@@ -36,6 +36,8 @@ FortiFlex is Fortinet's usage-based licensing solution that transforms how organ
 ## Core Components
 
 ### 1. FortiFlex Points
+
+FortiFlex points can be purchased from Cloud Marketplaces via a Private Offer form Fortinet, from Fortinet Partners, and converted from FortiPoints through the Fortinet Marketplace. FortiPoints are not covered in this workshop.
 
 {{< figure src="flex-points.png" alt="FortiPoints" class="center" >}}
 

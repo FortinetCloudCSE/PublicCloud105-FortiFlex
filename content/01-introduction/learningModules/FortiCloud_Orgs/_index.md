@@ -17,9 +17,9 @@ FortiCloud Organizations consolidate multiple FortiCloud Accounts into an Organi
 - IAM - {{% badge color="green" %}}Accounts{{% /badge %}} – numbered FortiCloud Account ID’s.
   - The Org has a single Root Account (belonging to MSSP)
   - MSSP can create child/member Accounts in an OU via FCLD Web GUI
-- IAM - {{% badge color="red" %}}Users{{% /badge %}} –3 types as described in docs
+- IAM - {{% badge color="red" %}}Users{{% /badge %}} – 3 types as described in docs
 
-1. IAM “users"- user entity managed in FCLD
+1. IAM "users"- user entity managed in FCLD
 
 - Can be local or Org with same “permission scope” and “permission profile” as below
 - Password must be set with “Reset URL”, which can only be triggered by admin (not user)
