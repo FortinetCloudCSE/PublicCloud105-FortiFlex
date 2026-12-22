@@ -26,17 +26,17 @@ The following steps should remain relatively consistent regardless of how you're
 
 {{% tab title="Import FortiFlex Postman Collection" %}}
 
-- In Postman, use an existing collection, or create a new one if you'd like
-- click on **File**-->**Import** in the top left corner, or **Import** button in the top left of the collection
-- On the import dialog, paste the following URL:
-  - `https://github.com/FortinetCloudCSE/fortiflexvm-api/blob/main/api/Postman/v2/FortiCloud%20Collection%20AssetMgmt%2C%20Organization%2C%20IAM%2C%20FortiFlex.postman_collection.json`
-- You should see the **FortiCloud Collection** appear in the left sidebar
+- Import the Postman Collection for this task
+- Click on the **Import** icon
+- Paste the collection URL:
+  - `https://raw.githubusercontent.com/FortinetCloudCSE/fortiflexvm-api/refs/heads/main/api/Postman/v2/FortiCloud%20Collection%20AssetMgmt%2C%20Organization%2C%20IAM%2C%20FortiFlex.postman_collection.json`
+- The **FortiCloud Collection** will appear in the left sidebar
 {{< figure src="p-import.png" alt="Postman Import Collection" >}}
 {{% /tab %}}
 
 {{% tab title="Postman Collection Variables" %}}
 
-- All variables used in the collection are stored at the highest level of the Collection (rather than in a seperate environment file)
+- All variables used in the collection are stored at the highest level of the Collection (rather than in a separate environment file)
 - Click on **Collection Title** in the left sidebar, then click on the **Variables** tab
 - You'll see variables for the following
 
@@ -88,14 +88,15 @@ Click on **Users (left nav menu) --> Add New --> API User**
 {{% /tab %}}
 {{% tab title="API User" %}}
 
-- Enter a description for the API User such as: `flex[XX]` where [XX] is your flex student number
+- Enter a email for the api user - the the email **flex[xx]@fortinetcloud.onmicrosoft.com**
+- Enter a description for the API User such as: `flex[XX] api user` where [XX] is your flex student number
 - Choose the **SysAdmin** Permission Profile
 - Click Next
 {{<figure src="add-api-user.png" alt="API User" >}}
 {{% /tab %}}
 {{% tab title="API Credentials" %}}
 - When the API User is created, you will see a message to download the credentials.
-- Click to download, and enter a password to encrypt the file, such as `FortiFlex2025!`
+- Click to download, and enter a password to encrypt the file, such as `FortiFlex123!`
 
 {{<figure src="api-user-cred-download.png" alt="API Credentials" >}}
 
@@ -173,7 +174,7 @@ Let's look at modifying entitlements via the API
 {{% notice note %}}
 The FortiFlex API is incredibly powerful and can create/modify every type of FortiFlex Config and Entitlement available.  However, doing so in a workshop would be complicated and create a large amount of overhead.  As such, the simplest mechanism to show modification of Flex entities is stopping and starting the entitlement you've already created!
 
-In a production environment, the main use case for stopping and starting entitlements would be in auto-scaling clusters where standby members aren't active all the time, so we don't need incur FortiFlex point deductions while the instances are not in use
+In a production environment, a main use case for stopping and starting entitlements could be in auto-scaling clusters where standby members aren't active all the time, the members that are not in use would not incur FortiFlex point deductions.
 {{% /notice %}}
 
 {{< tabs >}}

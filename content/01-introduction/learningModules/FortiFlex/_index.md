@@ -37,7 +37,7 @@ FortiFlex is Fortinet's usage-based licensing solution that transforms how organ
 
 ### 1. FortiFlex Points
 
-FortiFlex points can be purchased from Cloud Marketplaces via a Private Offer form Fortinet, from Fortinet Partners, and converted from FortiPoints through the Fortinet Marketplace. FortiPoints are not covered in this workshop.
+FortiFlex points can be purchased from Cloud Marketplaces via a Private Offer from Fortinet, from Fortinet Partners, and converted from FortiPoints through the Fortinet Marketplace. FortiPoints are not covered in this workshop.
 
 {{< figure src="flex-points.png" alt="FortiPoints" class="center" >}}
 
